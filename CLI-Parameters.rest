@@ -1,5 +1,19 @@
 CLI Parameters
 ==============
+
+**Default pipeline:**
+aliceVision_cameraInit ->
+aliceVision_featureExtraction ->
+aliceVision_imageMatching ->
+aliceVision_featureMatching ->
+StructureFromMotion ->
+aliceVision_prepareDenseScene ->
+aliceVision_depthMapEstimation ->
+aliceVision_depthMapFiltering ->
+aliceVision_meshing ->
+aliceVision_depthMapFiltering ->
+aliceVision_texturing
+
 aliceVision_cameraInit
 ======================
 
