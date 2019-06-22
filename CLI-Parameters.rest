@@ -14,7 +14,6 @@ aliceVision_meshing ->
 aliceVision_depthMapFiltering ->
 aliceVision_texturing
 
-meshroom_photogrammetry(.exe) will load all plugins
 
 aliceVision_cameraInit
 ======================
