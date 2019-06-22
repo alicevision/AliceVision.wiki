@@ -6,7 +6,7 @@ aliceVision_cameraInit ->
 aliceVision_featureExtraction ->
 aliceVision_imageMatching ->
 aliceVision_featureMatching ->
-StructureFromMotion ->
+aliceVision_incrementalSfM ->
 aliceVision_prepareDenseScene ->
 aliceVision_depthMapEstimation ->
 aliceVision_depthMapFiltering ->
