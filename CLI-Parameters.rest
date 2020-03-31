@@ -1,12 +1,15 @@
-CLI Parameters (WIP)
-====================
+CLI Parameters
+==============
 
 Default pipeline:
 -----------------
 
 aliceVision_cameraInit -> aliceVision_featureExtraction -> aliceVision_imageMatching -> aliceVision_featureMatching -> aliceVision_incrementalSfM -> aliceVision_prepareDenseScene -> aliceVision_depthMapEstimation -> aliceVision_depthMapFiltering -> aliceVision_meshing -> aliceVision_depthMapFiltering -> aliceVision_texturing
 
-Help information is provided when running the nodes without parameters.
+**Help information is provided when running the nodes without parameters.**
+
+AliceVision Meshroom CLI
+------------------------
 
 **It is recommended to use [Meshroom](https://github.com/alicevision/meshroom/releases) as it includes the following (cli) tools:**
 
