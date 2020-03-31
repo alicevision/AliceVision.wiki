@@ -8,7 +8,7 @@ aliceVision_cameraInit -> aliceVision_featureExtraction -> aliceVision_imageMatc
 
 Help information is provided when running the nodes without parameters.
 
-**It is recommended to use Meshroom https://github.com/alicevision/meshroom/releases as it includes the following tools:**
+**It is recommended to use [Meshroom](https://github.com/alicevision/meshroom/releases) as it includes the following (cli) tools:**
 
 **meshroom_photogrammetry**
 
