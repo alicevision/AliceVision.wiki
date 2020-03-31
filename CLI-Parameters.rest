@@ -34,7 +34,19 @@ You can override specific node settings.
 Loads all available nodes.
 Here you can use a graph file. If you create the file via the Meshroom GUI, you may need to modify paths within the mg file.
 
-[--node NODE_NAME] [--toNode NODE_NAME] [--forceStatus] [--forceCompute] [--extern] [--cache FOLDER] [-i ITERATION] GRAPHFILE.mg
+positional arguments:
 
+  GRAPHFILE.mg                        Filepath to a graph file.
+
+optional arguments:
+
+  -h, --help                          show this help message and exit
+  --node NODE_NAME                    Process the node. It will generate an error if the dependencies are not already computed.
+  --toNode NODE_NAME                  Process the node with its dependencies.
+  --forceStatus                       Force computation if status is RUNNING or SUBMITTED.
+  --forceCompute                      Compute in all cases even if already computed.
+  --extern                            Use this option when you compute externally after submission to a render farm from meshroom.
+  --cache FOLDER                      Override the cache folder
+  -i ITERATION, --iteration ITERATION
 
 
