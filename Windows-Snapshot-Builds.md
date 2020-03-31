@@ -1,7 +1,13 @@
 Building AliceVision on Windows can be complicated.
-If you need the most recent Alicevision build or want to test a new Pull Request / Commit, you can download pre-build snapshot binaries from the [appveyor build artifacts tab](https://ci.appveyor.com/project/AliceVision/alicevision/build/artifacts). The ZIP archive includes .exe, .dll, .lib, .exp files.
+If you need the most recent Alicevision build or want to test a new Pull Request / Commit, you can download pre-build snapshot binaries from the appveyor build artifacts tab. The ZIP archive includes .exe, .dll, .lib, .exp files.
 
-To get the latest develop build (and not the latest PR build), _copy the latest commit id for the [AliceVision develop repository](https://github.com/alicevision/AliceVision) and then search for the commit in the [appveyor history](https://ci.appveyor.com/project/AliceVision/alicevision/history)_.
+
+
+To get the latest develop build go to the [AliceVision develop repository](https://github.com/alicevision/AliceVision) and click on the green check mark:
+
+![appv](https://user-images.githubusercontent.com/8138537/78066015-7ac05300-7394-11ea-9026-ee0c009988a5.JPG)
+![appv2](https://user-images.githubusercontent.com/8138537/78066009-7a27bc80-7394-11ea-8b13-f359d16f2312.JPG)
+
 
 With snapshots, users can _test and report back on a bugfix/feature_ without waiting for the official release or needing to build AliceVision on their own. If you find bugs in a PR, please report them directly in the corresponding PR discussions.
 
