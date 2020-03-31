@@ -33,3 +33,6 @@ A: Linux: maybe OSX: unlikely (But you are welcome to contribute a travis/appvey
 
 Q: The Snapshot build does not work with Meshroom
 A: You need a Meshroom build that is compatible with your AliceVision build. Use the latest develop builds from Alicevision, Meshroom, qtplugins,... If this does not work for you, please use the official release.
+
+Q: SensorDatabase / VocTree is missing
+A: These files are not included in Snapshot builds. You can get the files from the official release archive.
