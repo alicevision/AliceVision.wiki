@@ -11,7 +11,7 @@ aliceVision_cameraInit -> aliceVision_featureExtraction -> aliceVision_imageMatc
 AliceVision Meshroom CLI
 ------------------------
 
-**It is recommended to use [Meshroom](https://github.com/alicevision/meshroom/releases) as it includes the following (cli) tools:**
+**It is recommended to use** [**Meshroom**](https://github.com/alicevision/meshroom/releases) as it includes the following (cli) tools:
 
 **meshroom_photogrammetry**
 
