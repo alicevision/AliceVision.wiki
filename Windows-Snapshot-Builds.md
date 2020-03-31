@@ -3,10 +3,13 @@ If you need the most recent Alicevision build or want to test a new Pull Request
 
 To get the latest develop build (and not the latest PR build), _copy the latest commit id for the [AliceVision develop repository](https://github.com/alicevision/AliceVision) and then search for the commit in the [appveyor history](https://ci.appveyor.com/project/AliceVision/alicevision/history)_.
 
+With snapshots, users can _test and report back on a bugfix/feature_ without waiting for the official release or needing to build AliceVision on their own.  
 
 Note: **Snapshot builds are intended for developers and testers and should be considered unstable.**
+For this reason, Snapshots are not officially supported and subject to change.
+
 _Artifacts older than 6 months are automatically deleted_
 
-With snapshots, users can _test and report back on a bugfix/feature_ without waiting for the official release or needing to build AliceVision on their own. For this reason, Snapshots are not officially supported and subject to change. 
+
 
 https://github.com/alicevision/AliceVision/pull/753
