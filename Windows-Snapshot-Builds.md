@@ -7,6 +7,7 @@ With snapshots, users can _test and report back on a bugfix/feature_ without wai
 
 Note: **Snapshot builds are intended for developers and testers and should be considered unstable.**
 For this reason, Snapshots are not officially supported and subject to change.
+You can find the latest [official, stable release here](https://github.com/alicevision/AliceVision/releases).
 
 _Artifacts older than 6 months are automatically deleted_
 
