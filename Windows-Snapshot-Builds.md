@@ -7,6 +7,6 @@ To get the latest develop build (and not the latest PR build), _copy the latest 
 Note: **Snapshot builds are intended for developers and testers and should be considered unstable.**
 _Artifacts older than 6 months are automatically deleted_
 
-With snapshots, users can _test and report back on a bugfix/feature_ without waiting for the official release or needing to build AliceVision on their own.
+With snapshots, users can _test and report back on a bugfix/feature_ without waiting for the official release or needing to build AliceVision on their own. For this reason, Snapshots are not officially supported and subject to change. 
 
 https://github.com/alicevision/AliceVision/pull/753
