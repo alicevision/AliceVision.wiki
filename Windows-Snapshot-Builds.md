@@ -17,17 +17,18 @@ Note: **Snapshot builds are intended for developers and testers and should be co
 For this reason, Snapshots are not officially supported and subject to change.
 You can find the latest [official, stable release here](https://github.com/alicevision/AliceVision/releases).
 
-_Artifacts older than 6 months are automatically deleted_
+Artifacts older than 6 months are automatically deleted
 
-
-
-https://github.com/alicevision/AliceVision/pull/753
 
 **QA**
 
 _Q: Why don´t you push Snapshot builds for AliceVision_develop to the Github Releases tab?_
 
 A: We don´t want to have hundreds of different releases with minor changes.
+
+_Q: Why is the Snapshot xy missing?_
+
+A: The build could be pending (yellow), failed (red) or has been deleted. Artifacts older than 6 months are automatically deleted
 
 _Q: Will there be Snapshot builds for Linux/OSX?_
 
