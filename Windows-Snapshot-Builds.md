@@ -17,8 +17,6 @@ Note: **Snapshot builds are intended for developers and testers and should be co
 For this reason, Snapshots are not officially supported and subject to change.
 You can find the latest [official, stable release here](https://github.com/alicevision/AliceVision/releases).
 
-Artifacts older than 6 months are automatically deleted
-
 
 **QA**
 
