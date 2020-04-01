@@ -1,21 +1,18 @@
 Building AliceVision on Windows can be complicated.
-If you need the most recent Alicevision build or want to test a new Pull Request / Commit, you can download pre-build snapshot binaries from the appveyor build artifacts tab. The ZIP archive includes .exe, .dll, .lib, .exp files.
-
-To get a _snapshot build from a commit within a open Pull Request_,click on the green check mark next to the commit id (continuous-integration/appveyor/pr — AppVeyor build succeeded .... Details) and then click on Details.
-
-
-To get the latest _develop snapshot build_ go to the [AliceVision develop repository](https://github.com/alicevision/AliceVision) and click on the green check mark:
-
-![appv](https://user-images.githubusercontent.com/8138537/78066015-7ac05300-7394-11ea-9026-ee0c009988a5.JPG)
-On the Appveyor page go to the Artifacts tab:
-![appv2](https://user-images.githubusercontent.com/8138537/78066009-7a27bc80-7394-11ea-8b13-f359d16f2312.JPG)
-
-
-With snapshots, users can _test and report back on a bugfix/feature_ without waiting for the official release or needing to build AliceVision on their own. If you find bugs in a PR, please report them directly in the corresponding PR discussions.
+If you need the most recent Alicevision build or want to test a new Pull Request / Commit, you can download pre-build snapshot binaries from the appveyor build Artifacts tab. The ZIP archive includes .exe, .dll, .lib, .exp files.
 
 Note: **Snapshot builds are intended for developers and testers and should be considered unstable.**
 For this reason, Snapshots are not officially supported and subject to change.
 You can find the latest [official, stable release here](https://github.com/alicevision/AliceVision/releases).
+
+To get a _snapshot build from a commit within a open Pull Request_, click on the green check mark next to the commit id (continuous-integration/appveyor/pr — AppVeyor build succeeded .... Details) and then click on Details and go to the Artifacts tab. If you find bugs in a PR, please report them directly in the corresponding PR discussions.
+
+To get the latest _develop snapshot build_ go to the [AliceVision develop repository](https://github.com/alicevision/AliceVision) and click on the green check mark and click on Details:
+
+![appv](https://user-images.githubusercontent.com/8138537/78066015-7ac05300-7394-11ea-9026-ee0c009988a5.JPG)
+
+On the Appveyor page go to the Artifacts tab:
+![appv2](https://user-images.githubusercontent.com/8138537/78066009-7a27bc80-7394-11ea-8b13-f359d16f2312.JPG)
 
 
 **QA**
