@@ -5,7 +5,7 @@ Note: **Snapshot builds are intended for developers and testers and should be co
 For this reason, Snapshots are not officially supported and subject to change.
 You can find the latest [official, stable release here](https://github.com/alicevision/AliceVision/releases).
 
-To get a _snapshot build from a commit within a open Pull Request_, click on the green check mark next to the commit id (continuous-integration/appveyor/pr — AppVeyor build succeeded .... Details) and then click on Details and go to the Artifacts tab. If you find bugs in a PR, please report them directly in the corresponding PR discussions.
+To get a _snapshot build from a commit within a open Pull Request_, click on the green check mark next to the commit id (continuous-integration/appveyor/pr — AppVeyor build succeeded .... Details), click on Details and go to the Artifacts tab. If you find bugs in a PR, please report them directly in the corresponding PR discussions.
 
 To get the latest _develop snapshot build_ go to the [AliceVision develop repository](https://github.com/alicevision/AliceVision) and click on the green check mark and click on Details:
 
