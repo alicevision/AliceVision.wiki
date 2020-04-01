@@ -25,19 +25,19 @@ https://github.com/alicevision/AliceVision/pull/753
 
 **QA**
 
-Q: Why don´t you push Snapshot builds for AliceVision_develop to the Github Releases tab?
+_Q: Why don´t you push Snapshot builds for AliceVision_develop to the Github Releases tab?_
 
 A: We don´t want to have hundreds of different releases with minor changes.
 
-Q: Will there be Snapshot builds for Linux/OSX?
+_Q: Will there be Snapshot builds for Linux/OSX?_
 
 A: Linux: maybe OSX: unlikely (But you are welcome to contribute a travis/appveyor setup file)
 
-Q: The Snapshot build does not work with Meshroom
+_Q: The Snapshot build does not work with Meshroom_
 
 A: You need a Meshroom build that is compatible with your AliceVision build. Use the latest develop builds from Alicevision, Meshroom, qtplugins,... If this does not work for you, please use the official release.
 
-Q: SensorDatabase / VocTree is missing
+_Q: SensorDatabase / VocTree is missing_
 
 A: These files are not included in Snapshot builds.
 * sensor database: a text database of sensor width per camera model.
