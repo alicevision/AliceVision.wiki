@@ -43,7 +43,7 @@ optional arguments:
   -h, --help                          show this help message and exit
   --node NODE_NAME                    Process the node. It will generate an error if the dependencies are not already computed.
   --toNode NODE_NAME                  Process the node with its dependencies.
-  --forceStatus                       Force computation if status is RUNNING or SUBMITTED.
+  --forceStatus                       Force computation if the status is RUNNING or SUBMITTED.
   --forceCompute                      Compute in all cases even if already computed.
   --extern                            Use this option when you compute externally after submission to a render farm from meshroom.
   --cache FOLDER                      Override the cache folder
