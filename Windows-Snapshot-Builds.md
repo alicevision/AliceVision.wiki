@@ -1,3 +1,5 @@
+Note: At the moment the snapshot does not work properly. It will be fixed soon. https://github.com/alicevision/meshroom/issues/887
+
 Building AliceVision on Windows can be complicated.
 If you need the most recent Alicevision build or want to test a new Pull Request / Commit, you can download pre-build snapshot binaries from the appveyor build Artifacts tab. The ZIP archive includes .exe, .dll, .lib, .exp files.
 
