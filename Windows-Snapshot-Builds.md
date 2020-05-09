@@ -41,3 +41,34 @@ A: These files are not included in Snapshot builds.
 Provided in AliceVision source tree: {ALICEVISION_ROOT}/src/aliceVision/sensorDB/cameraSensors.db
 * voctree (optional): for larger datasets (>200 images), greatly improves image matching performances.
 It can be downloaded [here](https://gitlab.com/alicevision/trainedVocabularyTreeData/raw/master/vlfeat_K80L3.SIFT.tree).
+
+---
+
+Once there a snapshot builds available for all Meshroom components, they can be arranged into the following struture:
+
+> # Meshroom standalone structure
+>
+> - Meshroom/
+>
+>    - Meshroom    # main executable
+>    - COPYING.md  # Meshroom COPYING file
+>
+>    - aliceVision/
+>        - bin/    # runtime bundled binaries (windows: exe + libs, unix: executables)
+>        - lib/    # runtime bundled libraries (unix: libs)
+>        - share/  # resource files
+>            - aliceVision/
+>                - COPYING.md         # AliceVision COPYING file
+>                - cameraSensors.db   # sensor database
+>                - vlfeat_K80L3.tree  # [voctree file](https://gitlab.com/alicevision/trainedVocabularyTreeData/raw/master/vlfeat_K80L3.SIFT.tree)
+> - lib/      # Python lib folder
+> - qtPlugins/
+>    - imageformats
+>        - QtOIIOPlugin dll/lib
+>    - qml
+>        - AlembicEntity
+>            - alembicEntityQmlPlugin dll/lib
+>        - AliceVision
+>            - qtAliceVisionPlugin dll/lib
+>        - DepthMapEntity
+>            - depthMapEntityQmlPlugin dll/lib
