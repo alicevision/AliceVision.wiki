@@ -47,6 +47,6 @@ optional arguments:
   --forceCompute                      Compute in all cases even if already computed.
   --extern                            Use this option when you compute externally after submission to a render farm from meshroom.
   --cache FOLDER                      Override the cache folder
-  -i ITERATION, --iteration ITERATION
+  -i,--iteration ITERATION            Number of iterations
 
 
