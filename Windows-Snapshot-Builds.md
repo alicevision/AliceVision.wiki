@@ -1,4 +1,4 @@
-Note: At the moment the snapshot does not work properly. It will be fixed soon. https://github.com/alicevision/meshroom/issues/887 In the meantime you can use this working snapshot from [March 2020](https://github.com/natowi/meshroom_external_plugins/releases/download/av-dev2020.0.1/alicevision2020.0.1Win64.zip)
+Note: At the moment the snapshot does not work properly. It will be fixed with the merge of [this PR](https://github.com/alicevision/AliceVision/pull/776) In the meantime you can use this working snapshot from [March 2020](https://github.com/natowi/meshroom_external_plugins/releases/download/av-dev2020.0.1/alicevision2020.0.1Win64.zip)
 This snapshot can directly be used from the cli, but does not work with latest Meshroom devbuild.
 
 Building AliceVision on Windows can be complicated.
