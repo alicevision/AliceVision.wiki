@@ -1,7 +1,7 @@
 # List of alicevision cli tools (WIP)
 
 The CLI tools have a build-in help text. To display the help, run a tool without parameters from within the CLI.
-Additional information can be found [here](https://meshroom-manual.readthedocs.io/en/latest/node-reference/node-reference.html)
+Additional information can be found [here](https://meshroom-manual.readthedocs.io/en/latest/node-reference/node-reference.html). Some tools may be restricted to a specific AliceVision version.
 
 # Default reconstruction
 
@@ -49,11 +49,15 @@ Filters out unwanted elements from the mesh
 
 Texturing creates UVs and projects the textures change quality and size/ file type of texture
 
-**optional**
+# Optional
 
 ## aliceVision_cameraLocalization
 
+Perform camera localization and retrieve the motion of an animated camera in the scene of the 3D reconstruction
+
 ## aliceVision_convertLDRToHDR
+
+Converts LDR images to HDR images
 
 ## aliceVision_convertRAW
 
