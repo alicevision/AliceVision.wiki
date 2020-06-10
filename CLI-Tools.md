@@ -2,9 +2,51 @@
 
 # Default reconstruction
 
-detailed references for the following nodes can be found [here](https://meshroom-manual.readthedocs.io/en/latest/node-reference/node-reference.html)
+References for the following nodes can be found [here](https://meshroom-manual.readthedocs.io/en/latest/node-reference/node-reference.html)
 
-aliceVision_cameraInit -> aliceVision_featureExtraction -> aliceVision_imageMatching -> aliceVision_featureMatching -> aliceVision_incrementalSfM -> aliceVision_prepareDenseScene -> aliceVision_depthMapEstimation -> aliceVision_depthMapFiltering -> aliceVision_meshing -> aliceVision_depthMapFiltering -> aliceVision_texturing
+## 1. aliceVision_cameraInit
+
+CameraInit loads image metadata, sensor information and generates viewpoints.sfm and cameraInit.sfm.
+
+## 2. aliceVision_featureExtraction
+
+Extracts features from the images, as well as descriptors for those features.
+
+## 3. aliceVision_imageMatching
+
+This is a preprocessing step which figures out which images make sense to match to each other.
+
+## 4. aliceVision_featureMatching
+
+Finds the correspondence between the images, using feature descriptors.
+
+## 5. aliceVision_incrementalSfM
+
+The StructureFromMotion (Incremental SfM) will reconstruct 3D points from the input images. (For Global SfM use the GlobalSfM node.)
+
+## 6. aliceVision_prepareDenseScene
+
+This node undistorts the images and generates EXR images
+
+## 7. aliceVision_depthMapEstimation
+
+(DepthMap) Retrieves the depth value of each pixel for all cameras that have been resolved by SfM.
+
+## 8. aliceVision_depthMapFiltering
+
+The DepthMapFilter forces depth consistency.
+
+## 9. aliceVision_meshing
+
+Generate dense point cloud and mesh from SfM point cloud or DepthMap
+
+## 10. aliceVision_meshFiltering
+
+Filters out unwanted elements from the mesh
+
+## 11. aliceVision_texturing
+
+Texturing creates UVs and projects the textures change quality and size/ file type of texture
 
 **optional**
 
@@ -25,8 +67,6 @@ aliceVision_cameraInit -> aliceVision_featureExtraction -> aliceVision_imageMatc
 ## aliceVision_meshDecimate
 
 ## aliceVision_meshDenoising
-
-## aliceVision_meshFiltering
 
 ## aliceVision_meshResampling
 
