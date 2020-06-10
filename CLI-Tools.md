@@ -1,8 +1,9 @@
 # List of alicevision cli tools (WIP)
 
-# Default reconstruction
+The CLI tools have a build-in help text. To display the help, run a tool without parameters from within the CLI.
+Additional information can be found [here](https://meshroom-manual.readthedocs.io/en/latest/node-reference/node-reference.html)
 
-References for the following nodes can be found [here](https://meshroom-manual.readthedocs.io/en/latest/node-reference/node-reference.html)
+# Default reconstruction
 
 ## 1. aliceVision_cameraInit
 
