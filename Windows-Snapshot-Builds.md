@@ -1,6 +1,3 @@
-Note: At the moment the snapshot does not work properly. It will be fixed with the merge of [this PR](https://github.com/alicevision/AliceVision/pull/776) In the meantime you can use this working snapshot from [March 2020](https://github.com/natowi/meshroom_external_plugins/releases/download/av-dev2020.0.1/alicevision2020.0.1Win64.zip)
-This snapshot can directly be used from the cli, but does not work with latest Meshroom devbuild.
-
 Building AliceVision on Windows can be complicated.
 If you need the most recent Alicevision build or want to test a new Pull Request / Commit, you can download pre-build snapshot binaries from the appveyor build Artifacts tab. The ZIP archive includes .exe, .dll, .lib, .exp files.
 
