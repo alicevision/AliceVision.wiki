@@ -27,6 +27,7 @@ You can override specific node settings.
 - meshroom: "--pipeline" option to override the default pipeline with your own project file. It also supports an environment variable MESHROOM_DEFAULT_PIPELINE.
 
 - meshroom_photogrammetry: "--paramOverrides NODE.param=value" allows to set a parameter directly from the command line.
+Example (enable GPUin FE): --paramOverrides FeatureExtraction:forceCpuExtraction=0
 
 
 **meshroom_compute**
@@ -51,7 +52,3 @@ optional arguments:
 
 
 
-
-Override example
-
---paramOverrides FeatureExtraction:forceCpuExtraction=0
